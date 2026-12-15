@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "fixture_version": "0.1.2",
-  "core_version": "1.0.0-beta.39",
-  "core_commit": "2adede228e1d0be3559ca74e8e2665bbf65d8e1f",
-  "core_zip_sha256": "13fd72cc785bed3d888d258b9ad3e1ef771acfece35fb424d69ee04d9a4c56ef",
-  "provider_api": 15,
-  "addon_api": 17,
+  "core_version": "1.0.0-beta.56",
+  "core_commit": "970d1d49b56a72dfbf5afbbe9520b8d56e9828ad",
+  "core_zip_sha256": "8935827b9488add3161033d17a5e5fce0a841812751dff1d823bcd503969bfe1",
+  "provider_api": 16,
+  "addon_api": 18,
   "admin_interaction_api": 3
 }
